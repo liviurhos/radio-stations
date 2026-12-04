@@ -603,7 +603,7 @@
     {
       "name": "Radio Cafe Romania",
       "streamURL": "http://live.radiocafe.ro/live.aac",
-      "imageURL": "https://radiocafe.ro/wp-content/uploads/2018/12/small-resize.png",
+      "imageURL": "https://radiocafe.ro/assets/logo-about.png",
       "desc": "Muzica De Poveste",
       "longDesc": "",
       "country": "RO",
@@ -901,8 +901,8 @@
     },
     {
       "name": "Radio Pro Manele",
-      "streamURL": "https://live.radiopromanele.com/8000/stream;",
-      "imageURL": "https://www.radiopromanele.com/assets/images/logo.png",
+      "streamURL": "https://sonica.cloudstreaming.eu/8000/stream",
+      "imageURL": "https://www.radiopromanele.ro/logo.png",
       "desc": "Manele | Manele Si Petrecere | Manele Și Petrecere | Petrecere Și Manele",
       "longDesc": "",
       "country": "RO",
@@ -1110,7 +1110,7 @@
     {
       "name": "Radio Oldies Romania",
       "streamURL": "https://live.radiooldies.ro/9200/stream",
-      "imageURL": "https://www.radiooldies.ro/wp-content/uploads/2018/02/radiooldies-logo.png",
+      "imageURL": "https://www.radiooldies.ro/wp-content/themes/radiooldies-retro-neon/assets/radio-oldies-logo.png",
       "desc": "80'S | 80S | 90'S | 90S | Oldies",
       "longDesc": "",
       "country": "RO",
@@ -1384,7 +1384,7 @@
     {
       "name": "Radio Etno Mania",
       "streamURL": "http://live.radioetnomania.com:9300/stream",
-      "imageURL": "https://radioetnomania.com/wp-content/uploads/2023/04/cropped-Radio-Etno-Mania-180x180.png",
+      "imageURL": "https://www.radioetnomania.com/banner-original.jpg",
       "desc": "Folk | Muzică Populară | Petrecere | Populară",
       "longDesc": "",
       "country": "RO",
@@ -1514,7 +1514,7 @@
     {
       "name": "Retró Rádió Csíkszereda",
       "streamURL": "http://online.radioretro.ro:8002/RetroRadio.mp3",
-      "imageURL": "https://www.radioretro.ro/images/logo.png",
+      "imageURL": "https://radioretro.ro/assets/og.jpg",
       "desc": "Oldies | Pop Rock | Retro",
       "longDesc": "",
       "country": "RO",
