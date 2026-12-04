@@ -54,7 +54,7 @@
     },
 	{
       "name": "Radio Zu",
-      "streamURL": "http://zuicast.digitalag.ro:9420/zu",
+      "streamURL": "https://ivm.antenaplay.ro/liveaudio/radiozu/playlist.m3u8",
       "imageURL": "https://radiozu.ro/img/hiturile-se-asculta-la-zu.jpg",
       "desc": "Top 40",
       "longDesc": "",
