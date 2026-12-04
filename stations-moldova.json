@@ -107,7 +107,7 @@
     {
       "name": "Hit FM Best Hits",
       "streamURL": "https://radio3.dixi.md/listen/hit_fm_best_hits/hitfm_besthits128.aac",
-      "imageURL": "https://github.com/liviurhos/radio-stations/blob/main/images/hitfmradiomd.jpg",
+      "imageURL": "https://liviurhos.github.io/radio-stations/images/hitfmradiomd.jpg",
       "desc": "Hit FM Best Hits",
       "longDesc": "",
       "country": "MD",
@@ -120,7 +120,7 @@
     {
       "name": "Hit FM Dance",
       "streamURL": "https://radio4.dixi.md/listen/hit_fm_dance_hits/hitfmdancehits128.aac",
-      "imageURL": "https://hitfm.md/img/channel/UeQgWheVLHBE63ci22JkSZkWPRVr4DQn.png",
+      "imageURL": "https://hitfm.md/img/channel/UeQgWheVLHBE63ci22JkSZkWPRVr4DQn.jpg",
       "desc": "Hit FM Dance",
       "longDesc": "",
       "country": "MD",
@@ -133,7 +133,7 @@
     {
       "name": "Hit Fm Drive Mode",
       "streamURL": "https://radio7.dixi.md/listen/hit_fm_drive_mode/hitfmdrivemode128.aac",
-      "imageURL": "https://hitfm.md/img/channel/O5C6AuIJ8qrgSy9nW13gXaJWKPInbbGw.png",
+      "imageURL": "https://hitfm.md/img/channel/O5C6AuIJ8qrgSy9nW13gXaJWKPInbbGw.jpg",
       "desc": "Hit Fm Drive Mode",
       "longDesc": "",
       "country": "MD",
@@ -146,7 +146,7 @@
     {
       "name": "Hit FM Hot Hits",
       "streamURL": "https://radio3.dixi.md/listen/hit_fm_hot_hits/hitfm_hothits128.aac",
-      "imageURL": "https://hitfm.md/img/channel/9kerjdTBithrVuJ5FwQp7ogz3XQvxwD1.png",
+      "imageURL": "https://hitfm.md/img/channel/9kerjdTBithrVuJ5FwQp7ogz3XQvxwD1.jpg",
       "desc": "Hit FM Hot Hits",
       "longDesc": "",
       "country": "MD",
@@ -159,7 +159,7 @@
     {
       "name": "Hit FM Summer Hits",
       "streamURL": "https://radio4.dixi.md/listen/hit_fm_summer_hits/hitfmsummerhits128.aac",
-      "imageURL": "https://hitfm.md/img/channel/po9MyKpEGxHdwPoBgbuAHmAlWrFibGIh.png",
+      "imageURL": "https://hitfm.md/img/channel/po9MyKpEGxHdwPoBgbuAHmAlWrFibGIh.jpg",
       "desc": "Hit FM Summer Hits",
       "longDesc": "",
       "country": "MD",
@@ -172,7 +172,7 @@
     {
       "name": "HIT FM Retro Hits 70s - 80s",
       "streamURL": "https://radio7.dixi.md/listen/retro_hits_70-80s/hitfm_retrohits7080.aac",
-      "imageURL": "https://hitfm.md/img/channel/vXUdWBHEnpWK4xWi9nnS3ZlwFchd28zL.png",
+      "imageURL": "https://hitfm.md/img/channel/vXUdWBHEnpWK4xWi9nnS3ZlwFchd28zL.jpg",
       "desc": "70s | 80s | Retro | 90s | Dance | Eurodance",
       "longDesc": "",
       "country": "MD",
@@ -185,7 +185,7 @@
     {
       "name": "HIT FM 90s Hits",
       "streamURL": "https://radio4.dixi.md/listen/hit_fm_90s_hits/90s_hits128.aac",
-      "imageURL": "https://hitfm.md/img/channel/Ooz8R0MdxwA7m7XxrG10EMIPfWWs6Bzb.png",
+      "imageURL": "https://hitfm.md/img/channel/Ooz8R0MdxwA7m7XxrG10EMIPfWWs6Bzb.jpg",
       "desc": "90s | Dance | Eurodance",
       "longDesc": "",
       "country": "MD",
@@ -198,7 +198,7 @@
     {
       "name": "HIT FM 2000s Hits",
       "streamURL": "https://radio3.dixi.md/listen/hit_fm_2000s_hits/hitfm2000hit128.aac",
-      "imageURL": "https://hitfm.md/img/channel/jXKIeaOwGKFI7aW30oSpWCsuSvnopXjJ.png",
+      "imageURL": "https://hitfm.md/img/channel/jXKIeaOwGKFI7aW30oSpWCsuSvnopXjJ.jpg",
       "desc": "90s | 2000s | Dance | Eurodance",
       "longDesc": "",
       "country": "MD",
@@ -211,7 +211,7 @@
     {
       "name": "HIT FM 2010s Hits",
       "streamURL": "https://radio7.dixi.md/listen/2010s_hits/2010hits.aac",
-      "imageURL": "https://hitfm.md/img/channel/KSJ9MJnsBtA7K7c0g2zDmSayIXpoNROz.png",
+      "imageURL": "https://hitfm.md/img/channel/KSJ9MJnsBtA7K7c0g2zDmSayIXpoNROz.jpg",
       "desc": "90s | 2000s | Dance | Eurodance",
       "longDesc": "",
       "country": "MD",
@@ -224,7 +224,7 @@
     {
       "name": "HIT FM Romantic Hits",
       "streamURL": "https://radio7.dixi.md/listen/romantic_hits/hitfm_romantichits128.aac",
-      "imageURL": "https://hitfm.md/img/channel/he7C5ohiUQPv7vbE5sWuWIFep96Q1Lj7.png",
+      "imageURL": "https://hitfm.md/img/channel/he7C5ohiUQPv7vbE5sWuWIFep96Q1Lj7.jpg",
       "desc": "Romantic | 90s | 2000s | Dance | Eurodance",
       "longDesc": "",
       "country": "MD",
@@ -237,7 +237,7 @@
     {
       "name": "HIT FM Latino Hits",
       "streamURL": "https://radio4.dixi.md/listen/hit_fm_latino_hits/radio.mp3",
-      "imageURL": "https://hitfm.md/img/channel/c9bBvHrFnIaIehPInCARMtW6H09KFdkT.png",
+      "imageURL": "https://hitfm.md/img/channel/c9bBvHrFnIaIehPInCARMtW6H09KFdkT.jpg",
       "desc": "Latino",
       "longDesc": "",
       "country": "MD",
@@ -250,7 +250,7 @@
     {
       "name": "HIT FM GYM Hits",
       "streamURL": "https://radio3.dixi.md/listen/hit_fm_gym_hits/gymhits.aac",
-      "imageURL": "https://hitfm.md/img/channel/y5uPPSsvCDjsDQMAPJFRcDYfVBeWI3h6.png",
+      "imageURL": "https://hitfm.md/img/channel/y5uPPSsvCDjsDQMAPJFRcDYfVBeWI3h6.jpg",
       "desc": "GYM | Workout",
       "longDesc": "",
       "country": "MD",
@@ -263,7 +263,7 @@
     {
       "name": "HIT FM Rock Hits",
       "streamURL": "https://radio4.dixi.md/listen/hit_fm_rock_hits/rock_hits128.aac",
-      "imageURL": "https://hitfm.md/img/channel/HHNdfZpAeCKLh2U8PWob1n8fZhpgh7D5.png",
+      "imageURL": "https://hitfm.md/img/channel/HHNdfZpAeCKLh2U8PWob1n8fZhpgh7D5.jpg",
       "desc": "Rock",
       "longDesc": "",
       "country": "MD",
@@ -276,7 +276,7 @@
     {
       "name": "HIT FM KPOP Hits",
       "streamURL": "https://radio3.dixi.md/listen/kpop_hits/kpop_hits.aac",
-      "imageURL": "https://hitfm.md/img/channel/0LR5YEeqgrq2UMM3yGCoEWkuYUUsRDGq.png",
+      "imageURL": "https://hitfm.md/img/channel/0LR5YEeqgrq2UMM3yGCoEWkuYUUsRDGq.jpg",
       "desc": "KPOP",
       "longDesc": "",
       "country": "MD",
