@@ -29,7 +29,7 @@
     {
       "name": "Dance Fm Moldova",
       "streamURL": "http://37.233.41.76:8000/dancefm",
-      "imageURL": "http://dancefmmoldova.md/images/96x96/10648733/dancefmlogosmall.png",
+      "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHIIZoidV9cn3wVs87r2We3bYVWHT0ag5pBCIQyXN5-g&s=10",
       "desc": "Dance | Dance Pop | Electronic | House | New Music | Pop",
       "longDesc": "",
       "country": "MD",
@@ -289,7 +289,7 @@
     {
       "name": "IMAGO FM",
       "streamURL": "https://radio.imago.fm:8007/_a",
-      "imageURL": "http://imago.fm/pic/covers/67/imagofm_background_2026_irinafurtuna_02_optimized.jpg",
+      "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTBgw94ieiUkvM84cCb0_3CO15ijW0rBBldWVYfa_iU&s",
       "desc": "imago.fm",
       "longDesc": "",
       "country": "MD",
@@ -354,7 +354,7 @@
     {
       "name": "Love Radio Moldova",
       "streamURL": "http://37.233.41.76:8000/lovefm",
-      "imageURL": "https://www.loveradio.md/images/150/17771890/LoveLOGO-B9qMFexq7M0dX3JnIiw_og.png",
+      "imageURL": "https://loveradio.md/wp-content/uploads/2026/05/LoveLOGO.png",
       "desc": "Pop | Dance | Top | Hits",
       "longDesc": "",
       "country": "MD",
@@ -367,7 +367,7 @@
     {
       "name": "Master Class FM (MD)",
       "streamURL": "https://listen3.myradio24.com/master1",
-      "imageURL": "https://masterclassfm.md/pwa-192x192.png",
+      "imageURL": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRmlR2kouu1DMqk5AgyRWwyPsDz-O05aR5XhBZUJscagQ&s",
       "desc": "Pop",
       "longDesc": "",
       "country": "MD",
